@@ -1,366 +1,711 @@
 :root {
-	--iris: #4D5AE5;
-	--ocean: #404BBF;
-	--navy-blue: #2E2F42;
-	--green: #31D0AA;
-	--slate: #434455;
-	--light-slate: #8E8F99;
-	--cornflower: #E7E9FC;
-	--cloud: #F4F4FD;
-	--navy-blue-modal: #2E2F42;
-	--grey: #2E2F42;
-	--white: #FFFFFF;
-	--dairy: #FCFCFC;
-	
-	--main-font-family: "Roboto";
-	--secondary-font-family: "Raleway";
-	
-	
-	--column-gap: 24px;
-	--row-gap:var(--column-gap);
+    --iris: #4D5AE5;
+    --ocean: #404BBF;
+    --navy-blue: #2E2F42;
+    --green: #31D0AA;
+    --slate: #434455;
+    --light-slate: #8E8F99;
+    --cornflower: #E7E9FC;
+    --cloud: #F4F4FD;
+    --navy-blue-modal: #2E2F42;
+    --grey: #2E2F42;
+    --white: #FFFFFF;
+    --dairy: #FCFCFC;
+
+    --main-font-family: "Roboto";
+    --secondary-font-family: "Raleway";
+
+    --column-gap: 24px;
+    --row-gap: var(--column-gap);
 }
 
-
 body {
-	font-family: var(--main-font-family), sans-serif;
-	font-size: 16px;
-	line-height: 1.5;
-	color: var(--slate);
-	background-color: var(--white);
-	margin: 0;
-	padding: 0;
+    font-family: var(--main-font-family), sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--slate);
+    background-color: var(--white);
+    margin: 0;
+    padding: 0;
 }
 
 h1, h2, h3, h4, h5, h6, p {
-	margin: 0;
+    margin: 0;
 }
 
 h1, h2, h3, .header-h3, p {
-	letter-spacing: 0.02em;
+    letter-spacing: 0.02em;
 }
 
 h1, h2 {
-	font-weight: 700;
+    font-weight: 700;
 }
 
 h2, h3, .header-h3 {
-	color: var(--navy-blue);
+    color: var(--navy-blue);
 }
 
 h1 {
-	font-size: 56px;
-	line-height: 1.07;
-	color: var(--white);
+    font-size: 56px;
+    line-height: 1.07;
+    color: var(--white);
 }
 
 h2 {
-	font-size: 36px;
-	line-height: 1.11;
-	text-transform: capitalize;
+    font-size: 36px;
+    line-height: 1.11;
+    text-transform: capitalize;
 }
 
 h3, .header-h3 {
-	font-weight: 500;
-	font-size: 20px;
-	line-height: 1.2;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.2;
 }
 
 address {
-	font-style: normal;
-	
+    font-style: normal;
 }
 
 button {
-	font-family: inherit;
-	font-weight: 500;
-	letter-spacing: 0.04em;
-	cursor: pointer;
-	background-color: var(--iris);
-	color: var(--white);
-	padding: 16px 32px;
-	border: 0 none;
-	border-radius: 4px;
-	line-height: 1.5;
+    font-family: inherit;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    background-color: var(--iris);
+    color: var(--white);
+    padding: 16px 32px;
+    border: 0 none;
+    border-radius: 4px;
+    line-height: 1.5;
 }
 
 button:hover {
-	--iris: var(--ocean);
-	transition: background-color cubic-bezier(0.4, 0, 0.2, 1) 250ms;
+    background-color: var(--ocean);
+    transition: background-color cubic-bezier(0.4, 0, 0.2, 1) 250ms;
 }
 
 a {
-	text-decoration: none;
-	letter-spacing: 0.02em;
-	color: inherit;
-	transition: background-color cubic-bezier(0.4, 0, 0.2, 1) 250ms;
+    text-decoration: none;
+    letter-spacing: 0.02em;
+    color: inherit;
+    transition: background-color cubic-bezier(0.4, 0, 0.2, 1) 250ms;
 }
 
 img {
-	display: block;
-	max-width: 100%;
-	height: auto;
+    display: block;
+    max-width: 100%;
+    height: auto;
 }
 
 a.action-link:hover {
-	color: var(--ocean);
+    color: var(--ocean);
 }
 
 header {
-	border-bottom: 1px solid #E7E9FC;
-	padding-block: 24px;
+    border-bottom: 1px solid #E7E9FC;
+    padding-block: 24px;
 }
 
 header .logo {
-	margin-right: 76px;
+    margin-right: 76px;
 }
 
 header address {
-	margin-left: auto;
+    margin-left: auto;
 }
 
 nav .flex, address .flex {
-	grid-gap: 40px;
+    grid-gap: 40px;
 }
 
 nav .current {
-	position: relative;
+    position: relative;
 }
 
 nav .current a {
-	color: var(--ocean);
+    color: var(--ocean);
 }
 
 nav .current:after {
-	content: '';
-	width: 100%;
-	height: 4px;
-	border-radius: 2px;
-	background-color: var(--ocean);
-	left: 0;
-	bottom: -25px;
-	position: absolute;
+    content: '';
+    width: 100%;
+    height: 4px;
+    border-radius: 2px;
+    background-color: var(--ocean);
+    left: 0;
+    bottom: -25px;
+    position: absolute;
 }
 
 .container {
-	max-width: 1158px;
-	margin-inline: auto;
-	padding-inline: 15px;
+    max-width: 1158px;
+    margin-inline: auto;
+    padding-inline: 15px;
 }
 
 .hero {
-	padding-block: 176px;
-	background-image: url(../images/people-office.webp);
-	background-position: center;
-	background-repeat: no-repeat;
-	background-size: 1440px auto;
-	position: relative;
+    padding-block: 176px;
+    background-image: url(../images/people-office.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 1440px auto;
+    position: relative;
 }
 
 .hero > * {
-	position: relative;
-	z-index: 3;
+    position: relative;
+    z-index: 3;
 }
 
 .hero:before {
-	content: '';
-	position: absolute;
-	width: 100%;
-	height: 100%;
-	background-color: #2E2F42B2;
-	left: 0;
-	top: 0;
-	
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #2E2F42B2;
+    left: 0;
+    top: 0;
 }
 
 .section {
-	padding-block: 120px;
+    padding-block: 120px;
 }
 
 .section-title {
-	text-align: center;
-	margin-block-end: 72px;
+    text-align: center;
+    margin-block-end: 72px;
 }
 
 .flex {
-	display: flex;
-	margin: 0;
-	padding: 0;
-	list-style-type: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
 }
 
 [class*="flex-items-"] {
-	flex-wrap: wrap;
-	row-gap: var(--row-gap);
-	column-gap: var(--column-gap);
-	flex-grow: 0;
-	flex-shrink: 1;
+    flex-wrap: wrap;
+    row-gap: var(--row-gap);
+    column-gap: var(--column-gap);
+    flex-grow: 0;
+    flex-shrink: 1;
 }
 
 .flex-items-1-3 > * {
-	width: calc((100% - 2 * var(--column-gap)) / 3);
+    width: calc((100% - 2 * var(--column-gap)) / 3);
 }
 
 .flex-items-1-4 > * {
-	width: calc((100% - 3 * var(--column-gap)) / 4);
+    width: calc((100% - 3 * var(--column-gap)) / 4);
 }
 
 .logo {
-	font-family: var(--secondary-font-family), sans-serif;
-	text-transform: uppercase;
-	font-weight: 700;
-	font-size: 18px;
-	letter-spacing: 0.03em;
-	color: var(--navy-blue);
-	line-height: 1.333;
-	display: inline-block;
+    font-family: var(--secondary-font-family), sans-serif;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 0.03em;
+    color: var(--navy-blue);
+    line-height: 1.333;
+    display: inline-block;
 }
 
 .logo span {
-	color: var(--iris);
+    color: var(--iris);
 }
 
 .hero {
-	text-align: center;
-	background-color: var(--navy-blue);
+    text-align: center;
+    background-color: var(--navy-blue);
 }
 
 .benefits p, .portfolio-card p {
-	margin-block-start: 8px;
+    margin-block-start: 8px;
 }
 
 .icon-container {
-	background-color: var(--cloud);
-	border: 1px solid var(--light-slate);
-	text-align: center;
-	padding-block: 24px;
-	border-radius: 4px;
-	margin-block-end: 8px;
+    background-color: var(--cloud);
+    border: 1px solid var(--light-slate);
+    text-align: center;
+    padding-block: 24px;
+    border-radius: 4px;
+    margin-block-end: 8px;
 }
 
 .node-social-icons {
-	display: flex;
-	list-style-type: none;
-	padding: 0;
-	margin: 0;
-	grid-gap: 16px;
+    display: flex;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    grid-gap: 16px;
 }
 
 .node-social-icons a {
-	display: flex;
-	border-radius: 50%;
-	width: 40px;
-	height: 40px;
-	padding: 12px;
-	background-color: var(--iris);
+    display: flex;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    padding: 12px;
+    background-color: var(--iris);
+    transition: background-color cubic-bezier(0.4, 0, 0.2, 1) 250ms;
 }
 
-.node-social-icons a:hover, .node-social-icons a:focus {
-	background-color: var(--ocean);
+.node-social-icons a:hover,
+.node-social-icons a:focus {
+    background-color: var(--ocean);
 }
 
 .team {
-	background-color: var(--cloud);
+    background-color: var(--cloud);
 }
 
 .team-card {
-	box-shadow: 0 1px 6px rgba(46, 47, 66, 0.08), 0 1px 1px rgba(46, 47, 66, 0.16), 0 2px 1px rgba(46, 47, 66, 0.08);
-	border-radius: 0 0 4px 4px;
+    box-shadow: 0 1px 6px rgba(46, 47, 66, 0.08), 0 1px 1px rgba(46, 47, 66, 0.16), 0 2px 1px rgba(46, 47, 66, 0.08);
+    border-radius: 0 0 4px 4px;
 }
 
 .team-card div {
-	padding: 32px 16px;
+    padding: 32px 16px;
 }
 
 .team-card h3 {
-	line-height: 1.2;
+    line-height: 1.2;
 }
 
 .team-card p {
-	margin-block-start: 8px;
+    margin-block-start: 8px;
 }
 
 .team-card .node-social-icons {
-	justify-content: space-between;
-	margin-block-start: 8px;
+    justify-content: space-between;
+    margin-block-start: 8px;
 }
 
 .team-card, .portfolio-card {
-	background-color: var(--white);
+    background-color: var(--white);
 }
 
 .portfolio {
-	--row-gap: 48px;
+    --row-gap: 48px;
 }
 
 .portfolio-card {
-	transition: box-shadow cubic-bezier(0.4, 0, 0.2, 1) 250ms;
+    transition: box-shadow cubic-bezier(0.4, 0, 0.2, 1) 250ms;
 }
 
 .portfolio-card .portfolio-card-overlay-container {
-	position: relative;
-	overflow: hidden;
+    position: relative;
+    overflow: hidden;
 }
+
 .portfolio-card .portfolio-card-overlay {
-	transform: translateY(100%);
-	position: absolute;
-	top: 0;
-	left: 0;
-	transition: transform cubic-bezier(0.4, 0, 0.2, 1) 250ms;
-	color: #fff;
-	background-color: var(--iris);
-	width: 100%;
-	height: 100%;
-	padding: 40px 32px 40px 32px;
+    transform: translateY(100%);
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: transform cubic-bezier(0.4, 0, 0.2, 1) 250ms;
+    color: #fff;
+    background-color: var(--iris);
+    width: 100%;
+    height: 100%;
+    padding: 40px 32px;
 }
 
 .portfolio-card .portfolio-card-body {
-	padding: 32px 16px;
-	border-width: 0 1px 1px 1px;
-	border-style: solid;
-	border-color: #E7E9FC;
+    padding: 32px 16px;
+    border-width: 0 1px 1px 1px;
+    border-style: solid;
+    border-color: #E7E9FC;
 }
 
 .portfolio-card:hover {
-	box-shadow: 0 1px 6px rgba(46, 47, 66, 0.08), 0 1px 1px rgba(46, 47, 66, 0.16), 0 2px 1px rgba(46, 47, 66, 0.08);
+    box-shadow: 0 1px 6px rgba(46, 47, 66, 0.08), 0 1px 1px rgba(46, 47, 66, 0.16), 0 2px 1px rgba(46, 47, 66, 0.08);
 }
 
 .portfolio-card:hover .portfolio-card-overlay {
-	transform:translateY(0);
+    transform: translateY(0);
 }
 
 .team-card {
-	text-align: center;
+    text-align: center;
 }
 
 nav a {
-	font-weight: 500;
-	color: var(--navy-blue);
+    font-weight: 500;
+    color: var(--navy-blue);
 }
 
 nav a:hover {
-	color: var(--ocean);
+    color: var(--ocean);
 }
 
+/* ==========================================
+   FOOTER
+========================================== */
 footer {
-	background-color: var(--navy-blue);
-	color: var(--white);
-	padding-block: 100px;
+    background-color: var(--navy-blue);
+    color: var(--white);
+    padding-block: 100px;
 }
 
 footer .logo {
-	color: inherit;
+    color: inherit;
 }
 
 footer p {
-	max-width: 264px;
-	margin-block-start: 16px;
+    max-width: 264px;
+    margin-block-start: 16px;
 }
 
 footer .container > .flex {
-	align-items: start;
-	grid-gap: 120px;
+    align-items: start;
+    gap: 120px;
 }
 
 footer .col-2 p {
-	margin-block: 0 8px;
+    margin-block: 0 8px;
+}
+
+/* D1: Footer subscribe form styles */
+.col-3 {
+    margin-left: auto;
+}
+
+.footer-form-title {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: var(--white);
+    margin-block: 0 16px;
+    max-width: none;
+}
+
+.footer-subscribe-form {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.footer-subscribe-input {
+    width: 264px;
+    height: 40px;
+    padding: 8px 16px;
+    background-color: transparent;
+    border: 1px solid var(--white);
+    border-radius: 4px;
+    color: var(--white);
+    font-size: 12px;
+    line-height: 2;
+    letter-spacing: 0.04em;
+    outline: none;
+    transition: border-color cubic-bezier(0.4, 0, 0.2, 1) 250ms;
+}
+
+.footer-subscribe-input::placeholder {
+    color: var(--white);
+    opacity: 0.6;
+}
+
+.footer-subscribe-input:focus {
+    border-color: var(--iris);
+}
+
+.footer-subscribe-btn {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 8px 24px;
+    min-width: 165px;
+    height: 40px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 0.04em;
+    background-color: var(--iris);
+    color: var(--white);
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    transition: background-color cubic-bezier(0.4, 0, 0.2, 1) 250ms;
+}
+
+.footer-subscribe-btn:hover,
+.footer-subscribe-btn:focus {
+    background-color: var(--ocean);
+}
+
+/* ==========================================
+   VISUALLY HIDDEN (accessibility)
+========================================== */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    border: 0;
+    padding: 0;
+    white-space: nowrap;
+    clip-path: inset(100%);
+    clip: rect(0 0 0 0);
+    overflow: hidden;
+}
+
+/* ==========================================
+   B1-B7: BACKDROP & MODAL
+========================================== */
+
+/* B2: Backdrop fills 100% of viewport, fixed */
+.backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(46, 47, 66, 0.4);
+    z-index: 999;
+    /* B6: Hidden by default */
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity cubic-bezier(0.4, 0, 0.2, 1) 250ms,
+                visibility cubic-bezier(0.4, 0, 0.2, 1) 250ms;
+}
+
+/* B7: Show when is-open class added */
+.backdrop.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+/* B3, B4: Modal centered horizontally and vertically */
+.modal {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 408px;
+    min-height: 584px;
+    background-color: var(--dairy);
+    border-radius: 4px;
+    padding: 72px 24px 24px 24px;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.14),
+                0 1px 3px rgba(0, 0, 0, 0.12),
+                0 2px 1px rgba(0, 0, 0, 0.2);
+    transition: transform cubic-bezier(0.4, 0, 0.2, 1) 250ms;
+}
+
+/* B5: Close button in top-right corner */
+.modal-close-btn {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--cornflower);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 50%;
+    cursor: pointer;
+    color: var(--navy-blue);
+    transition: background-color cubic-bezier(0.4, 0, 0.2, 1) 250ms,
+                border-color cubic-bezier(0.4, 0, 0.2, 1) 250ms,
+                color cubic-bezier(0.4, 0, 0.2, 1) 250ms;
+}
+
+.modal-close-btn:hover,
+.modal-close-btn:focus {
+    background-color: var(--ocean);
+    border-color: transparent;
+    color: var(--white);
+}
+
+/* ==========================================
+   D2: MODAL FORM STYLES
+========================================== */
+.modal-title {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    text-align: center;
+    color: var(--navy-blue);
+    margin-block-end: 16px;
+}
+
+.modal-field {
+    margin-block-end: 8px;
+}
+
+.modal-label {
+    display: block;
+    font-size: 12px;
+    line-height: 1.17;
+    letter-spacing: 0.04em;
+    color: var(--light-slate);
+    margin-block-end: 4px;
+}
+
+.modal-input-wrap {
+    position: relative;
+}
+
+.modal-input {
+    width: 100%;
+    height: 40px;
+    padding: 11px 38px;
+    border: 1px solid rgba(46, 47, 66, 0.4);
+    border-radius: 4px;
+    background-color: transparent;
+    outline: none;
+    font-size: 12px;
+    line-height: 1.17;
+    letter-spacing: 0.04em;
+    color: var(--navy-blue);
+    /* D6: Transition for focus */
+    transition: border-color cubic-bezier(0.4, 0, 0.2, 1) 250ms;
+    box-sizing: border-box;
+}
+
+/* D3: Input border color changes on focus */
+.modal-input:focus {
+    border-color: var(--iris);
+}
+
+/* D3: Icon color changes on focus */
+.modal-input:focus + .modal-icon {
+    fill: var(--iris);
+}
+
+.modal-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    fill: var(--navy-blue);
+    pointer-events: none;
+    transition: fill cubic-bezier(0.4, 0, 0.2, 1) 250ms;
+}
+
+/* Comment / Textarea */
+.modal-field:has(.modal-textarea) {
+    margin-block-end: 16px;
+}
+
+.modal-textarea {
+    width: 100%;
+    height: 120px;
+    padding: 8px 16px;
+    border: 1px solid rgba(46, 47, 66, 0.4);
+    border-radius: 4px;
+    background-color: transparent;
+    outline: none;
+    font-family: inherit;
+    font-size: 12px;
+    line-height: 1.17;
+    letter-spacing: 0.04em;
+    color: var(--navy-blue);
+    resize: none;
+    transition: border-color cubic-bezier(0.4, 0, 0.2, 1) 250ms;
+    box-sizing: border-box;
+    display: block;
+}
+
+.modal-textarea::placeholder {
+    color: rgba(46, 47, 66, 0.4);
+}
+
+.modal-textarea:focus {
+    border-color: var(--iris);
+}
+
+/* D4-D5: Custom checkbox */
+.modal-checkbox-wrap {
+    margin-block-end: 24px;
+}
+
+.modal-checkbox-label {
+    font-size: 12px;
+    line-height: 1.17;
+    letter-spacing: 0.04em;
+    color: var(--light-slate);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+/* D4: Hide native checkbox */
+.modal-checkbox {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+    clip: rect(0 0 0 0);
+    overflow: hidden;
+}
+
+/* D5: Custom checkbox appearance */
+.modal-custom-checkbox {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    border: 1px solid rgba(46, 47, 66, 0.4);
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    fill: transparent;
+    background-color: transparent;
+    transition: background-color cubic-bezier(0.4, 0, 0.2, 1) 250ms,
+                border-color cubic-bezier(0.4, 0, 0.2, 1) 250ms,
+                fill cubic-bezier(0.4, 0, 0.2, 1) 250ms;
+}
+
+/* When checkbox is checked — fill custom box */
+.modal-checkbox:checked + .modal-custom-checkbox {
+    background-color: var(--ocean);
+    border-color: var(--ocean);
+    fill: var(--cloud);
+}
+
+.modal-privacy-link {
+    color: var(--iris);
+    text-decoration: underline;
+    transition: color cubic-bezier(0.4, 0, 0.2, 1) 250ms;
+}
+
+.modal-privacy-link:hover,
+.modal-privacy-link:focus {
+    color: var(--ocean);
+}
+
+/* Submit button */
+.modal-submit-btn {
+    display: block;
+    margin-inline: auto;
+    min-width: 169px;
+    height: 56px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 0.04em;
+    color: var(--white);
+    background-color: var(--iris);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color cubic-bezier(0.4, 0, 0.2, 1) 250ms;
+}
+
+.modal-submit-btn:hover,
+.modal-submit-btn:focus {
+    background-color: var(--ocean);
 }
