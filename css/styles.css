@@ -17,6 +17,11 @@
 
     --column-gap: 24px;
     --row-gap: var(--column-gap);
+
+    /* SVG icon colors */
+    --color0: #F4F4FD;
+    --color1: #2E2F42;
+    --color2: #4D5AE5;
 }
 
 body {
@@ -579,7 +584,7 @@ footer .col-2 p {
 
 /* D3: Icon color changes on focus */
 .modal-input:focus + .modal-icon {
-    fill: var(--iris);
+    color: var(--iris);
 }
 
 .modal-icon {
@@ -587,9 +592,9 @@ footer .col-2 p {
     left: 16px;
     top: 50%;
     transform: translateY(-50%);
-    fill: var(--navy-blue);
+    color: var(--navy-blue);
     pointer-events: none;
-    transition: fill cubic-bezier(0.4, 0, 0.2, 1) 250ms;
+    transition: color cubic-bezier(0.4, 0, 0.2, 1) 250ms;
 }
 
 /* Comment / Textarea */
